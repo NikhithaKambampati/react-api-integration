@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "John",
+    "email": "john@gmail.com",
+    "phone": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "David",
+    "email": "david@gmail.com",
+    "phone": "9876543211"
+  },
+  {
+    "id": 3,
+    "name": "Emma",
+    "email": "emma@gmail.com",
+    "phone": "9876543212"
+  },
+  {
+    "id": 4,
+    "name": "Sophia",
+    "email": "sophia@gmail.com",
+    "phone": "9876543213"
+  },
+  {
+    "id": 5,
+    "name": "Michael",
+    "email": "michael@gmail.com",
+    "phone": "9876543214"
+  }
+]
